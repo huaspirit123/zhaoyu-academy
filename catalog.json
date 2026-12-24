@@ -1,5 +1,49 @@
 [
   {
+    "slug": "agent-follow-mcp-living-web-manifesto",
+    "title": "人点关注，AI 连 MCP：当网站成为活体节点，智能体时代的组织社交协议与心智资产范式",
+    "subtitle": "人和人社交点关注，未来 Agent 和 Agent 社交点 MCP：双轨关注协议、K-S-M-H 四元心智资产模型与活体官网工程落地",
+    "category": "智能体工程",
+    "badge": "范式白皮书 · 活体协议",
+    "date": "2026.12.24",
+    "readMinutes": 13,
+    "chapterCount": 10,
+    "chapters": [
+      "从书签与“点关注”，到“连 MCP”：人类社交与智能体社交的分水岭",
+      "第一性原理：为什么 llms.txt 只是电子名片，MCP + Skill 才是活体神经接口？",
+      "活体组织节点的 K-S-M-H 四层架构：连上 MCP 后，AI 到底能选什么？",
+      "交互式架构图谱：透视「人点关注 × AI 连 MCP」活体官网四层运行链路",
+      "别只听概念：在本页现场验证 https://arch-ai.top/mcp 实时握手",
+      "当你的 AI 开始“关注组织”：去中心化智能体社交图谱与 ODC 发现公地汇流",
+      "当全网百万网站长出“连入我的 AI”按钮，商业世界将发生哪四场地震？",
+      "实战决策模拟器：测算你的官网升级为「活体节点」的订阅效率与转化杠杆",
+      "先假设我们全错了：这套「人点关注 × AI 连 MCP」蓝图会撞上哪五堵硬墙？",
+      "30 天（最小 1 天 MVP）活体官网改造路线图、开源协议契约与核心术语词典"
+    ],
+    "features": [
+      "双轨拓扑SVG沙箱",
+      "在线真实MCP探活",
+      "复利决策模拟器",
+      "五轮红队与16词百科"
+    ],
+    "tags": [
+      "MCP",
+      "Agent Follow",
+      "人点关注AI连MCP",
+      "活体网站",
+      "Skill",
+      "Memory",
+      "Agent Harness",
+      "渐进式披露",
+      "Skill-Led Growth"
+    ],
+    "summary": "人和人社交点「关注」，未来 Agent 和 Agent 社交点「MCP」。本文从第一性原理提出「人点关注 × AI 连 MCP」双轨连接协议，定义活体组织节点的 K-S-M-H 四元心智资产模型（Knowledge / Skills / Memory / Agent Harness），剖析去中心化智能体社交图谱与 Skill-Led Growth 飞轮，附在线真实 MCP 握手测试舱、五轮红队攻防与开源 Schema，且已同步在 arch-ai.top/mcp 真实落地。",
+    "file": "articles/agent-follow-mcp-living-web-manifesto.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/tree/main/papers/agent-follow-mcp-living-web-manifesto",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/agent-follow-mcp-living-web-manifesto.html"
+  },
+  {
     "slug": "ambient-hardware-agent-manifesto",
     "title": "万物即机体：超越人形幻觉，广义硬件智能体与大型空间的超级具身范式",
     "subtitle": "为什么未来最大的 AI 市场不在软件 Agent 也不止于人形机器人，而在将万亿级物理传感器、声光显控与基础设施编织为超级空间智能体",

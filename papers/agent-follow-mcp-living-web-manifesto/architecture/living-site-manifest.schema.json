@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://arch-ai.top/schemas/living-site-manifest.schema.json",
+  "title": "Living Organization Node Manifest (Human Follow x Agent Follow)",
+  "description": "Open protocol schema enabling any website to declare Dual-Track Following: Human Follow (bookmarks, RSS, open repositories) and Agent Follow (read-only remote MCP endpoint plus progressive-disclosure Skills, Memory guardrails, and Agent Harnesses).",
+  "type": "object",
+  "required": ["schema_version", "node_type", "protocol", "organization", "human_follow", "agent_follow", "security_policy"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+$" },
+    "node_type": { "type": "string", "const": "living-organization-node" },
+    "protocol": { "type": "string", "pattern": "^human-follow-agent-follow/[0-9]+\\.[0-9]+$" },
+    "organization": {
+      "type": "object",
+      "required": ["id", "name", "homepage"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "name": { "type": "string" },
+        "english_name": { "type": "string" },
+        "tagline": { "type": "string" },
+        "homepage": { "type": "string", "format": "uri" },
+        "connect_hub": { "type": "string", "format": "uri" },
+        "github_archive": { "type": "string", "format": "uri" }
+      }
+    },
+    "human_follow": {
+      "type": "object",
+      "required": ["rss"],
+      "properties": {
+        "rss": { "type": "string", "format": "uri" },
+        "bookmark_url": { "type": "string", "format": "uri" },
+        "github_repo": { "type": "string", "format": "uri" },
+        "newsletter_url": { "type": "string", "format": "uri" }
+      }
+    },
+    "agent_follow": {
+      "type": "object",
+      "required": ["asset_catalog"],
+      "properties": {
+        "mcp": {
+          "type": "object",
+          "required": ["url", "transport", "read_only"],
+          "properties": {
+            "url": { "type": "string", "format": "uri" },
+            "transport": { "type": "string", "enum": ["streamable-http", "sse"] },
+            "manifest": { "type": "string", "format": "uri" },
+            "read_only": { "type": "boolean" },
+            "max_top_level_tools": { "type": "integer", "minimum": 1, "maximum": 12 }
+          }
+        },
+        "meta_skill": { "type": "string", "format": "uri" },
+        "asset_catalog": { "type": "string", "format": "uri" },
+        "llms_txt": { "type": "string", "format": "uri" },
+        "llms_full_txt": { "type": "string", "format": "uri" }
+      }
+    },
+    "asset_layers": {
+      "type": "object",
+      "properties": {
+        "knowledge": { "type": "string" },
+        "skills": { "type": "string" },
+        "memory": { "type": "string" },
+        "harness": { "type": "string" }
+      }
+    },
+    "security_policy": {
+      "type": "object",
+      "required": ["public_endpoint_mode", "progressive_disclosure", "contains_secrets"],
+      "properties": {
+        "public_endpoint_mode": { "type": "string", "enum": ["strict-read-only", "oauth-scoped"] },
+        "progressive_disclosure": { "type": "boolean" },
+        "contains_secrets": { "type": "boolean", "const": false }
+      }
+    }
+  }
+}
