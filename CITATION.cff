@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "Zhaoyu Academy (兆域学堂): Open Research Papers & Architecture Whitepapers by AARCH"
+message: "If you cite or build upon research papers or schemas from Zhaoyu Academy, please cite this repository and the corresponding interactive paper edition on arch-ai.top."
+type: dataset
+authors:
+  - name: "AARCH-兆域智能 (Zhaoyu Academy Research)"
+    website: "https://arch-ai.top/academy/"
+repository-code: "https://github.com/huaspirit123/zhaoyu-academy"
+url: "https://arch-ai.top/academy/"
+abstract: >-
+  Zhaoyu Academy (兆域学堂) is the open research archive of AARCH (https://arch-ai.top/),
+  publishing deep whitepapers, formal architectural frameworks, and interactive studies on
+  generalized hardware agents, macro-scale spatial super-agents, JEPA world models,
+  Robot-Use Agents (RUA), post-software civilization architecture, and enterprise AI engineering.
+keywords:
+  - hardware-agent
+  - generalized-embodiment
+  - spatial-super-agent
+  - physical-ai
+  - embodied-ai
+  - cyber-physical-systems
+  - smart-buildings
+  - jepa-world-model
+  - robot-use-agent
+  - zhaoyu-academy
+license: CC-BY-SA-4.0
+version: "2026.12"
+date-released: "2026-12-24"
+preferred-citation:
+  type: report
+  title: "Everything as Embodiment: Beyond the Anthropomorphic Fallacy — Generalized Hardware Agents and Macro-Scale Spatial Super-Agents (万物即机体：超越人形幻觉，广义硬件智能体与大型空间的超级具身范式)"
+  authors:
+    - name: "AARCH-兆域智能 (Zhaoyu Academy Research)"
+  year: 2026
+  month: 12
+  institution:
+    name: "AARCH-兆域智能 · 兆域学堂 (Zhaoyu Academy)"
+  url: "https://arch-ai.top/academy/articles/ambient-hardware-agent-manifesto.html"

@@ -1,0 +1,163 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/papers/ambient-hardware-agent-manifesto/architecture/spatial-agent-node.schema.json",
+  "title": "Generalized Hardware Agent Node & Spatial-Temporal Event Envelope (AARCH Spatial-OS v1.0)",
+  "description": "Open architectural schema unifying heterogeneous physical sensors (HVAC, fire/smoke, vision, acoustic beamforming arrays, DAS/DTS/FBG fiber optics, displacement/strain SHM), ambient displays, electromechanical actuators, and mobile robot effectors into a macro-scale spatial super-agent.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "space_id",
+    "node_id",
+    "modality_class",
+    "agent_roles",
+    "spatial_anchor",
+    "protocol_binding",
+    "safety_envelope"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "aarch.spatial-agent.v1"
+    },
+    "space_id": {
+      "type": "string",
+      "description": "Canonical identifier of the macro-scale physical organism (e.g., terminal, station, hospital, stadium, utility tunnel)."
+    },
+    "node_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]{2,96}$",
+      "description": "Stable semantic node URI independent of legacy vendor point-soup names."
+    },
+    "legacy_point_ref": {
+      "type": "string",
+      "description": "Original BMS/FAS/SHM point tag preserved for non-invasive brownfield mapping (e.g., B2_AHU03_T_S_01)."
+    },
+    "modality_class": {
+      "type": "string",
+      "enum": [
+        "env_microclimate",
+        "fire_life_safety",
+        "optical_thermal_vision",
+        "acoustic_beamforming_array",
+        "dfos_das_vibration",
+        "dfos_dts_temperature",
+        "shm_fbg_strain_displacement",
+        "ambient_display_signaling",
+        "hvac_mep_actuator",
+        "mobile_robot_effector"
+      ]
+    },
+    "agent_roles": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": ["S_SENSING", "D_DISPLAY_FEEDBACK", "A_PHYSICAL_ACTUATION", "M_MOBILE_EFFECTOR"]
+      },
+      "description": "Generalized Embodiment Triad: any physical hardware bearing at least one of S/D/A participates in the super-agent."
+    },
+    "semantic_ontology": {
+      "type": "object",
+      "description": "Interoperable semantic alignment with Brick Schema, ASHRAE Standard 223P, and IFC/BIM.",
+      "properties": {
+        "brick_class": { "type": "string" },
+        "ashrae_223p_iri": { "type": "string" },
+        "ifc_guid": { "type": "string" },
+        "causal_relations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["predicate", "target_node_id"],
+            "properties": {
+              "predicate": {
+                "type": "string",
+                "enum": [
+                  "feeds",
+                  "monitors",
+                  "locatedIn",
+                  "structurallyCoupledWith",
+                  "thermallyCoupledWith",
+                  "acousticallyCovers",
+                  "visuallyCovers",
+                  "actuates",
+                  "guidesCrowdIn"
+                ]
+              },
+              "target_node_id": { "type": "string" },
+              "propagation_lag_ms": { "type": "number", "minimum": 0 }
+            }
+          }
+        }
+      }
+    },
+    "spatial_anchor": {
+      "type": "object",
+      "required": ["zone_id", "coordinate_frame"],
+      "properties": {
+        "zone_id": { "type": "string" },
+        "coordinate_frame": { "type": "string", "enum": ["BIM_LOCAL_M", "WGS84_ENU", "FIBER_LINEAR_M", "RAIL_MILEAGE_M"] },
+        "x_m": { "type": "number" },
+        "y_m": { "type": "number" },
+        "z_m": { "type": "number" },
+        "linear_range_m": {
+          "type": "array",
+          "items": { "type": "number" },
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "Start and end distance along fiber optic cable (DAS/DTS) or inspection rail."
+        }
+      }
+    },
+    "protocol_binding": {
+      "type": "object",
+      "required": ["transport", "clock_sync"],
+      "properties": {
+        "transport": {
+          "type": "string",
+          "enum": ["BACnet_IP", "OPC_UA", "Modbus_TCP", "MQTT_SparkplugB", "RTSP_ONVIF", "DFOS_gRPC_Stream", "RUA_MCP_Bridge", "Digital_Signage_API"]
+        },
+        "sampling_hz": { "type": "number", "minimum": 0 },
+        "clock_sync": { "type": "string", "enum": ["PTP_IEEE1588", "NTP_STRATUM1", "EDGE_MONOTONIC"] },
+        "privacy_edge_projection": {
+          "type": "string",
+          "enum": ["SCALAR_ONLY", "IRREVERSIBLE_EMBEDDING", "ANONYMIZED_HEATMAP", "EMERGENCY_ESCROW_ONLY"],
+          "description": "Minimal Sufficient Physical Representation guarantee at the edge."
+        }
+      }
+    },
+    "safety_envelope": {
+      "type": "object",
+      "required": ["authority_tier", "hard_interlock_standard"],
+      "properties": {
+        "authority_tier": {
+          "type": "string",
+          "enum": [
+            "T0_NEVER_AI_HARD_INTERLOCK",
+            "T1_READ_ONLY_SENSING",
+            "T2_ADVISORY_HUMAN_APPROVAL",
+            "T3_BOUNDED_AUTO_ACTUATION",
+            "T4_COGNITIVE_DISPLAY_ACTUATION"
+          ],
+          "description": "Hard boundary preventing LLM hallucinations from overriding deterministic life-safety interlocks."
+        },
+        "hard_interlock_standard": {
+          "type": "string",
+          "description": "Applicable deterministic safety code (e.g., IEC 61508 SIL-2, GB 50116, ISO 13849 PL-d)."
+        },
+        "bounded_setpoint_min": { "type": "number" },
+        "bounded_setpoint_max": { "type": "number" },
+        "max_slew_rate_per_min": { "type": "number" },
+        "fail_safe_state": { "type": "string" }
+      }
+    },
+    "health_calibration": {
+      "type": "object",
+      "properties": {
+        "drift_confidence_score": { "type": "number", "minimum": 0, "maximum": 1 },
+        "last_cross_modal_verified_utc": { "type": "string", "format": "date-time" },
+        "calibration_due_utc": { "type": "string", "format": "date-time" }
+      }
+    }
+  }
+}

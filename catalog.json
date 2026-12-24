@@ -1,0 +1,571 @@
+[
+  {
+    "slug": "ambient-hardware-agent-manifesto",
+    "title": "万物即机体：超越人形幻觉，广义硬件智能体与大型空间的超级具身范式",
+    "subtitle": "为什么未来最大的 AI 市场不在软件 Agent 也不止于人形机器人，而在将万亿级物理传感器、声光显控与基础设施编织为超级空间智能体",
+    "category": "具身智能与工业实战",
+    "badge": "学术白皮书 · 范式雄文",
+    "date": "2026.12.24",
+    "readMinutes": 25,
+    "chapterCount": 10,
+    "chapters": [
+      "问题重构与第一性原理：破除“具身＝人形”的扑翼机谬误",
+      "宏观经济学量级剪刀差：为何广义硬件 Agent 天花板远超软件 Agent？",
+      "巨型硬件智能体解剖学：大型公共建筑的七大物理器官谱系",
+      "从“烟囱孤岛”到“神经涌现”：为何传统 IBMS 三十年做不出硬件 Agent？",
+      "核心系统架构：Spatial-OS 广义硬件智能体五层神经栈",
+      "四大跨模态协同实战剧本：见证一座大型公共建筑“活过来”",
+      "存量激活经济学模型：三大技术路线定量账本实时试算",
+      "二阶产业重组与三阶文明推演：当世界上的建筑与城市“醒过来”",
+      "最强反对者红队反证：先假设我们全错了，它会撞上哪五堵硬墙？",
+      "90 天最小觉醒路线图、开源契约、20 词跨学科百科与文献"
+    ],
+    "features": [
+      "五层神经拓扑SVG沙箱",
+      "存量激活经济模拟器",
+      "五轮红队反证",
+      "GitHub开源联动"
+    ],
+    "tags": [
+      "广义硬件智能体",
+      "超级空间智能体",
+      "广义具身",
+      "分布式光纤DAS/DTS/FBG",
+      "声学相机",
+      "结构健康监测",
+      "Brick/223P",
+      "0-Token硬安全"
+    ],
+    "summary": "打破软件 Agent 天花板与人形机器人「扑翼机谬误」：从第一性原理提出广义具身定理（S-D-A 三元原则），系统解剖大型公共建筑的温湿度、消防报警、光热视觉、声学相机、DAS/DTS/FBG 分布式光纤、位移应变仪与显控反馈如何通过 Spatial-OS 五层架构涌现为超级空间智能体，附交互拓扑沙箱、经济账本试算器、开源 JSON Schema 与五轮红队反证。",
+    "file": "articles/ambient-hardware-agent-manifesto.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/tree/main/papers/ambient-hardware-agent-manifesto",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/ambient-hardware-agent-manifesto.html"
+  },
+  {
+    "slug": "china-open-models-frontier",
+    "title": "中国开源模型怎样才能超越海外闭源模型？",
+    "subtitle": "从文档、软件工程到科研任务，拆解能力差距与追赶时间",
+    "category": "前沿模型研究",
+    "badge": "对比研究",
+    "date": "2026.12.24",
+    "readMinutes": 16,
+    "chapterCount": 10,
+    "chapters": [
+      "先分清中国、开放权重与完整开源",
+      "文档单项领先，改代码与科研仍有明显差距",
+      "“落后四个月”回答的是另一个问题",
+      "算力短板要按每周能做完多少次实验来查",
+      "数据的价值取决于何时学、学什么、谁来判错",
+      "同一份权重，更换执行框架能相差 8.7 个百分点",
+      "一次人工接管值多少钱，能改变模型选择",
+      "开放的优势，取决于别人的改进能否回到下一版",
+      "追到两分以内要多久，持续领先又要多久",
+      "三条路线可以并行，第一笔钱应投向能查明失败的任务"
+    ],
+    "features": [
+      "分项对照图",
+      "人工接管成本试算",
+      "追赶时间试算",
+      "可下载PDF"
+    ],
+    "tags": [
+      "中国开源模型",
+      "开放权重",
+      "DeepSeek",
+      "Kimi",
+      "大模型评测",
+      "智能体"
+    ],
+    "summary": "同一份评测中，Kimi 在专业文档上高出 GPT 3 个百分点，在物理研究上却低了 30.2 个百分点。结合中外技术报告和独立评测，辨别算力、数据、验证方法与执行框架各自的影响，试算追平所需时间与人工接管成本。",
+    "file": "articles/china-open-models-frontier.html",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/china-open-models-frontier.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/china-open-models-frontier.md"
+  },
+  {
+    "slug": "tinyfish-aco-deep-dive",
+    "title": "TinyFish × ACO 终极深度剖析：从“无官网百万用户”神话看智能体目录分发、底层浏览器基建与商业化新机会",
+    "subtitle": "半年 0→100 万用户、96% 付费客户不进官网：解码 Mako 模型、10ms MicroVM、18 家竞品图谱与 3 大可落地实战机会",
+    "category": "增长与流量工程",
+    "badge": "交互式深研特刊",
+    "date": "2026.12.23",
+    "readMinutes": 34,
+    "chapterCount": 10,
+    "chapters": [
+      "01. 破局现象与公司档案：TinyFish 为何半年做到百万用户且 96% 付费客户不进官网？",
+      "02. 概念正本清源：究竟什么是 ACO？为什么必须拆穿它的“双义合一”？",
+      "03. TinyFish 硬核底层技术栈解剖：为什么通用大模型 + Playwright 拼不出来？",
+      "04. 百万增长引擎解剖：如何靠“目录寄生 + 免费钓鱼 + 会话内自动续费”跑出 71% 激活率？",
+      "05. 全球类似公司与协议全景矩阵：18 家核心玩家的融资、定位与真实打法",
+      "06. 他们具体是怎么做的？六大底层技术路线硬核横评与 ACO 最小工程契约",
+      "07. 实战决策模拟器：测算「ACO 目录寄生 × 智能体基建」的真实获客 ROI 与成本账本",
+      "08. 二阶与三阶连锁推演：当“无官网消费”与 AI 买手普及，商业世界将发生哪四场地震？",
+      "09. 最强反对者红队拷问：先假设 TinyFish 与 ACO 热潮全错了，它会撞上哪五堵硬墙？",
+      "10. 战略借鉴、3 大高胜率可落地机会与 16 个核心专有名词百科"
+    ],
+    "features": [
+      "双交互架构SVG",
+      "18家竞品实时矩阵",
+      "ACO增长ROI模拟器",
+      "16词术语百科"
+    ],
+    "tags": [
+      "TinyFish",
+      "ACO",
+      "AI目录分发",
+      "智能体商业优化",
+      "Web Agent",
+      "Mako模型",
+      "Stripe MPP",
+      "MCP"
+    ],
+    "summary": "深度解剖 2026 年底半年破百万用户、96% 付费客户不进官网的硅谷 Web Agent 基础设施黑马 TinyFish，从第一性原理厘清 ACO（AI 目录分发优化 × 智能体商业转化优化）双义真相，横评 18 家全球竞品与 UCP/ACP/MPP/x402 协议，并经五重红队拷问给出 5 条复用铁律与 3 大高胜率实战机会。",
+    "file": "articles/tinyfish-aco-deep-dive.html",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/tinyfish-aco-deep-dive.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/tinyfish-aco-deep-dive.md"
+  },
+  {
+    "slug": "post-software-civilization-manifesto",
+    "title": "软件已死，文明升维：后软件时代的 AI 三层架构、面状突破与人类专注力经济",
+    "subtitle": "当软件彻底原子化为系统介质：从管家、全域智囊团到科学扩疆与时间戳复利飞轮",
+    "category": "社会与技术",
+    "badge": "文明范式雄文",
+    "date": "2026.12.23",
+    "readMinutes": 32,
+    "chapterCount": 11,
+    "chapters": [
+      "软件的终结与原子化：为什么「会用某款软件的人才」正在成为历史名词？",
+      "技能之外的真正护城河：告别「工具培训」，重返基础科学与深层规律",
+      "后软件时代的 AI 三层文明架构：日常管家、全域智囊团与顶级科学扩疆引擎",
+      "科研范式的升维：告别「针尖式点突破」，以「建造一座未来城市」开启面状突破时代",
+      "「橡皮泥」隐喻与流动协作：为什么未来最昂贵的资产是「人的专注时间」？",
+      "文明激励的终极协议：用「发现时间戳」与「引用复用分润」点燃人类开拓飞轮",
+      "交互式推演实验室：测算你在后软件时代的「专注力 × 算力 × 时间戳复利」模型",
+      "二阶与三阶连锁推演：当四大社会底座同步重塑",
+      "最强反对者红队拷问：这套后软件蓝图会撞上哪五堵硬墙，如何从第一性原理破墙？",
+      "穿越分水岭的个体跃迁法则与 16 个后软件文明核心词典"
+    ],
+    "features": [
+      "三层AI交互图谱",
+      "未来城市8维耦合",
+      "专注力复利模拟器",
+      "16词实时百科"
+    ],
+    "tags": [
+      "后软件时代",
+      "软件原子化",
+      "AI三层架构",
+      "智囊随行",
+      "面状突破",
+      "AI橡皮泥",
+      "发现时间戳"
+    ],
+    "summary": "当 AI 打破所有软件边界并将软件彻底原子化为系统级计算介质，“会某款软件的人才”正在退场。本文从第一性原理拆解「日常管家 × 全域智囊团（智囊随行范式） × 顶级科学扩疆模型」三层文明架构，以「建造未来城市」剖析从针尖点突破到多学科面状突破的跃迁，以「AI 橡皮泥」隐喻论证人类专注时间成为最贵资产，并提出发现时间戳与引用复用微版税的文明正反馈飞轮及五重红队拷问。",
+    "file": "articles/post-software-civilization-manifesto.html",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/post-software-civilization-manifesto.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/post-software-civilization-manifesto.md"
+  },
+  {
+    "slug": "ai-society-2036",
+    "title": "当智能不再稀缺：AI 社会冲击与新运行框架",
+    "subtitle": "未来五到十年，社会靠什么运行？",
+    "category": "社会与技术",
+    "badge": "社会研究特刊",
+    "date": "2026.12.22",
+    "readMinutes": 21,
+    "chapterCount": 12,
+    "chapters": [
+      "先给结论：最稀缺的将不是答案",
+      "证据能告诉我们什么，不能告诉我们什么",
+      "不是“机器换人”那么简单",
+      "四条冲击链：谁先承压，靠什么纠偏",
+      "不是一个未来，而是四种制度结果",
+      "“责任型智能共同体”：六个可运行的制度件",
+      "新分配契约，也是一套新的价值观",
+      "在中国场景中，怎样设计试点",
+      "用 90 天检验一项组织试点",
+      "如何知道我们判断错了",
+      "最强反方：这套框架可能错在哪里",
+      "参考文献与研究边界"
+    ],
+    "features": [
+      "四种未来情景",
+      "六项制度设计",
+      "90 天试点清单",
+      "核心阅读与打印"
+    ],
+    "tags": [
+      "人工智能",
+      "社会学",
+      "劳动与分配",
+      "教育",
+      "公共治理",
+      "2031—2036"
+    ],
+    "summary": "当 AI 接手越来越多的入门任务，新人怎样积累经验？当答案变得便宜，谁来核验、谁来担责？从教育、劳动、信任和组织权力出发，推演四种未来，并给出可在 90 天内检验的试点方案。",
+    "file": "articles/ai-society-2036.html",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/ai-society-2036.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/ai-society-2036.md"
+  },
+  {
+    "slug": "personal-ai-os-zero-token-architecture",
+    "title": "个人私有 AI 工作 OS 全栈架构实战：0-Token 机械守护 × 按需大模型分层的极简多端工程范式",
+    "subtitle": "个人私有 AI 工作 OS 全栈架构实战：0-Token 机械守护 × 按需大模型分层的极简多端工程范式",
+    "category": "全栈架构深研",
+    "badge": "0-Token 私有OS实战",
+    "date": "2026.12.22",
+    "readMinutes": 9,
+    "chapterCount": 7,
+    "chapters": [
+      "第一性原理：为什么 90% 的“24 小时 AI 管家”会沦为 Token 碎钞机与内存黑洞？",
+      "交互式全栈架构图谱（点击切换 4 大实战视角 · 点击任意节点解剖设计细节）",
+      "极简资源实测账本：为什么 2GB 轻量云主机就能稳稳托起全套个人 AI OS？",
+      "实战成本模拟器：测算你的个人私有 AI OS 每天真实消耗多少 Token？",
+      "可编排 AI 定时任务控制面：把散落各机的自动化收归“一屏可控”",
+      "生产级 5 大深水工程坑复盘（真实踩坑与第一性原理根治）",
+      "12 个个人私有 AI OS 核心工程术语百科（支持实时检索）"
+    ],
+    "features": [
+      "交互式架构图谱",
+      "实时筛选与检索",
+      "实战决策模拟器",
+      "专有名词百科"
+    ],
+    "tags": [
+      "个人AI工作OS",
+      "0-Token机械守护",
+      "多端同步",
+      "FTS5检索",
+      "定时任务调度"
+    ],
+    "summary": "基于真实多端多机生产系统脱敏复盘，拆解 0-Token 确定性机械层 × 按需大模型分层的双轨范式：2GB 云服核心仅占 ~127MB、百万本地文件 2 秒级联邦直达、3-Way 防误删同步与可编排 AI 定时控制面全栈工程实践。",
+    "file": "articles/personal-ai-os-zero-token-architecture.html",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/personal-ai-os-zero-token-architecture.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/personal-ai-os-zero-token-architecture.md"
+  },
+  {
+    "slug": "jepa-world-model-sensors-rail-robot-guide",
+    "title": "JEPA 世界模型终极深度解读：从 LeJEPA、V-JEPA 2.1、H-JEPA 到轨道机器人与全谱系物理传感器的范式革命",
+    "subtitle": "JEPA 世界模型终极深度解读： 从 LeJEPA、V-JEPA 2.1、H-JEPA 到轨道机器人与全谱系物理传感器的范式革命",
+    "category": "具身智能与工业实战",
+    "badge": "JEPA × 全传感器雄文",
+    "date": "2026.12.18",
+    "readMinutes": 26,
+    "chapterCount": 9,
+    "chapters": [
+      "JEPA 的第一性原理：为什么说“在观测空间做生成”是物理 AI 的结构性死胡同？",
+      "2025–2026 JEPA 演进全景：六大核心突破如何把世界模型推入真实物理世界？",
+      "交互式 JEPA 架构演进图谱（点击切换 4 大视角与节点深入解剖）",
+      "JEPA 对一切视觉传感器的深层革命：告别“像素奴役”，步入物理因果视觉",
+      "不止于视觉：JEPA 对 LiDAR、IMU、触觉、声纹、射频与工业时序等一切传感器的统一意义",
+      "为什么说 JEPA 是多传感器融合的“终极圣杯”？三大不可替代的物理红利",
+      "当 JEPA 遇上轨道式智能巡检机器人：为什么它们会引爆工业具身智能的“奇点时刻”？",
+      "交互式收益模拟器：你的机器人或工业传感器体系引入 JEPA 能带来多大跃升？",
+      "保持工程清醒：JEPA 的四大现实边界、务实落地路线与 20 词百科"
+    ],
+    "features": [
+      "交互式架构图谱",
+      "实时筛选与检索",
+      "实战决策模拟器",
+      "专有名词百科"
+    ],
+    "tags": [
+      "JEPA世界模型",
+      "LeJEPA与SIGReg",
+      "V-JEPA 2.1",
+      "H-JEPA",
+      "全谱系传感器",
+      "轨道巡检机器人",
+      "RUA三层架构"
+    ],
+    "summary": "全景深度解读 2022–2026 JEPA（联合嵌入预测架构）第一性原理与 V-JEPA 2/2.1、LeJEPA(SIGReg)、VL-JEPA、H-JEPA 等六大里程碑，系统揭示 JEPA 对可见光、红外热成像、事件相机、LiDAR、雷达、编码器、IMU、触觉、声纹、射频与工业时序 12 类传感器的底层统一意义，并给出轨道机器人「JEPA 世界模型 × RUA 规划 × 本地硬安全」终极三层架构。",
+    "file": "articles/jepa-world-model-sensors-rail-robot-guide.html",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/jepa-world-model-sensors-rail-robot-guide.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/jepa-world-model-sensors-rail-robot-guide.md"
+  },
+  {
+    "slug": "rua-rail-inspection-robot-guide",
+    "title": "机器人控制新范式 RUA（Robot-Use Agent）全解与轨道式智能巡检机器人实战落地指南",
+    "subtitle": "机器人控制新范式 RUA（Robot-Use Agent）全解： 从前沿具身智能到轨道式智能巡检机器人的实战落地",
+    "category": "具身智能与工业实战",
+    "badge": "RUA × 工业巡检特刊",
+    "date": "2026.12.17",
+    "readMinutes": 24,
+    "chapterCount": 9,
+    "chapters": [
+      "什么是机器人控制 RUA？从 PLC、VLA 到 Robot-Use Agent 的范式跃迁",
+      "2026 RUA 技术谱系拆解：OpenRUA、uni-robot-agent、Fast-RUA 与 Bayesian-RUA",
+      "交互式 RUA 全链路控制架构图（点击切换 4 大视角与轨道巡检生产拓扑）",
+      "结合轨道机器人实际应用：为何轨道式巡检天然最适配 RUA 范式？",
+      "一线轨道巡检 6 大高频顽疾：传统硬编码脚本如何翻车，RUA + Bayesian-RUA 如何根治？",
+      "轨道机器人 RUA Tool Harness 原语设计实验室（按模块筛选 · 一键复制）",
+      "交互式选型模拟器：你的轨道巡检场景该用哪一代 RUA 架构？",
+      "工业落地路线图与安全红线：如何在存量轨道机器人上“无侵入”升级 RUA？",
+      "高频问答与 18 个 RUA / 具身智能 / 轨道巡检核心术语百科"
+    ],
+    "features": [
+      "交互式架构图谱",
+      "实时筛选与检索",
+      "实战决策模拟器",
+      "专有名词百科"
+    ],
+    "tags": [
+      "RUA机器人控制",
+      "Robot-Use Agent",
+      "轨道巡检机器人",
+      "OpenRUA与Fast-RUA",
+      "Bayesian-RUA",
+      "Harness工程"
+    ],
+    "summary": "深度解析 2026 具身智能控制新范式 RUA（Robot-Use Agent）与 OpenRUA、uni-robot-agent、Fast-RUA、Bayesian-RUA 演进脉络，横向对比 PLC/VLA/RUA，结合大跨度钢结构网架、金属屋面天沟、地下综合管廊与变电站轨道式巡检机器人 6 大一线痛点，提供双层安全控制架构、Tool Harness 契约原语与实战选型模拟器。",
+    "file": "articles/rua-rail-inspection-robot-guide.html",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/rua-rail-inspection-robot-guide.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/rua-rail-inspection-robot-guide.md"
+  },
+  {
+    "slug": "firecrawl-firegeo-deep-dive",
+    "title": "Firecrawl × FireGEO 深度调研报告 · 22 万星 AI 抓取基建与开源 GEO/SEO 增长方法论全解",
+    "subtitle": "Firecrawl × FireGEO 深度调研报告： 从 22 万星 AI 抓取基建到可复制的 GEO/SEO 增长闭环",
+    "category": "增长与流量工程",
+    "badge": "Firecrawl 深度特刊",
+    "date": "2026.12.15",
+    "readMinutes": 16,
+    "chapterCount": 9,
+    "chapters": [
+      "Firecrawl 生态全景：四层组件如何协同支撑企业 SEO 与 GEO",
+      "交互式 Firecrawl × FireGEO 全链路架构图（点击切换 4 种实战视图）",
+      "读透 FireGEO 的四个核心工程设计（拒绝黑盒营销玄学）",
+      "FireGEO 四维评分与增长杠杆实时模拟器",
+      "为什么只做“监控”没用？拆解 Firecrawl 官方周期增长脚本 weekly_loop.py",
+      "横向对比：Firecrawl 生态与 2026 年 GitHub 顶级开源 GEO/SEO 项目",
+      "拿自己的官网开刀：Firecrawl 视角下的真实问题与全面升级方案",
+      "落地 Firecrawl × FireGEO 前必须知道的 5 个真实工程坑",
+      "核心问答与 14 个 Firecrawl / GEO / SEO 关键术语"
+    ],
+    "features": [
+      "交互式架构图谱",
+      "实时筛选与检索",
+      "实战决策模拟器",
+      "专有名词百科"
+    ],
+    "tags": [
+      "Firecrawl",
+      "FireGEO",
+      "GEO生成式引擎优化",
+      "SEO技术审计",
+      "IndexNow",
+      "周期推广闭环"
+    ],
+    "summary": "源码级深度拆解 22 万星 Firecrawl 知识基建、官方开源 GEO 平台 FireGEO 四维可见度算法与 Profound 周期增长脚本，附交互式评分模拟器、2026 开源横评与 AARCH 官网实测升级全案。",
+    "file": "articles/firecrawl-firegeo-deep-dive.html",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/firecrawl-firegeo-deep-dive.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/firecrawl-firegeo-deep-dive.md"
+  },
+  {
+    "slug": "personal-multi-host-agent-mesh-guide",
+    "title": "个人多电脑主机组网与多 Agent 协同部署细则手册 · 生产级私域算力网格",
+    "subtitle": "把家里和办公室的电脑连成一张网： 个人多主机组网与多 Agent 协同部署细则",
+    "category": "智能体工程",
+    "badge": "部署细则手册",
+    "date": "2026.12.14",
+    "readMinutes": 17,
+    "chapterCount": 10,
+    "chapters": [
+      "交互式个人多机多 Agent 5 层拓扑图（点击切换 4 种协同链路）",
+      "跨网段多机安全组网：选型对比、防冲突铁律与四端入网细则",
+      "打通 N×(N-1) 全互联免密 SSH、跳板急救与跨机文件同步",
+      "个人多机运行多 Agent 的 4 大实战部署模式（按需自由组合）",
+      "让 4 台电脑的 Agent 共享同一份记忆，429 限额时秒级接棒不中断",
+      "跨平台部署脚本与配置模板实验室（按需筛选 · 一键复制）",
+      "生产级 8 大高频致命故障排查 + 12 条多机运维铁律",
+      "你的多机多 Agent 网格达到生产级了吗？交互式评估与落地路线生成器",
+      "多机互联与多 Agent 架构 20 个核心术语速查词典"
+    ],
+    "features": [
+      "交互式架构图谱",
+      "实时筛选与检索",
+      "实战决策模拟器",
+      "专有名词百科"
+    ],
+    "tags": [
+      "多机互联",
+      "Tailscale组网",
+      "多Agent协同",
+      "SSH免密网格",
+      "共享记忆中枢",
+      "本地算力池化"
+    ],
+    "summary": "系统拆解个人 2–6 台 Windows/macOS/Linux 主机加密组网、N×(N-1) 全互联免密 SSH 与跳板急救、4 大跨机多 Agent 编排模式（Orca 分布式/SSH 单兵/Sync Hub 跨账号 429 接管/本地算力池化）、12 份跨平台可复制脚本与 12 条生产运维红线。",
+    "file": "articles/personal-multi-host-agent-mesh-guide.html",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/personal-multi-host-agent-mesh-guide.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/personal-multi-host-agent-mesh-guide.md"
+  },
+  {
+    "slug": "orca-complete-guide",
+    "title": "Orca 全景实战指南 · 上手教程、多 Agent 编排、竞品横评与优缺点深析",
+    "subtitle": "不止是写代码的工具： Orca 多智能体并行总控台完全指南",
+    "category": "智能体工程",
+    "badge": "交互式实战特刊",
+    "date": "2026.12.12",
+    "readMinutes": 20,
+    "chapterCount": 10,
+    "chapters": [
+      "交互式 Orca 5 层 ADE 运行时架构图（点击切换 4 种核心工作模式）",
+      "零基础 15 分钟上手 Orca：安装、接入仓库与配置全步骤",
+      "Orca 8 大高阶实战场景：从多 Agent 编排到后台桌面操控",
+      "Orca CLI v1.4 高频命令速查与一键复制实验室",
+      "Orca 和其他类似应用到底有什么差别？四大阵营 11 款工具全景拆解",
+      "为什么开发者纷纷迁移到 Orca？8 大硬核工程优点深度拆解",
+      "客观避坑：Orca 的 8 大真实缺点、隐性成本与工程缓解方案",
+      "你到底该不该用 Orca？交互式选型评估与最佳部署拓扑生成器",
+      "Orca 与多 Agent 开发 20 个核心术语速查词典"
+    ],
+    "features": [
+      "交互式架构图谱",
+      "实时筛选与检索",
+      "实战决策模拟器",
+      "专有名词百科"
+    ],
+    "tags": [
+      "Orca",
+      "多Agent编排",
+      "Git Worktree",
+      "ADE开发环境",
+      "竞品对比",
+      "优缺点避坑"
+    ],
+    "summary": "基于 Orca v1.4.308（stablyai/orca）实测：系统拆解 15 分钟上手全流程、5 层 ADE 运行时架构、8 大高阶工作流、20 条可复制 CLI 命令实验室、四大阵营 11 款竞品横向差异、8 大硬核优势与 8 大真实避坑缓解方案，内置选型适配度模拟器与 20 词百科。",
+    "file": "articles/orca-complete-guide.html",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/orca-complete-guide.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/orca-complete-guide.md"
+  },
+  {
+    "slug": "geo-seo-master-guide",
+    "title": "2026 GEO 与 SEO 全景实战指南 · 全球顶级实践与 GitHub 开源整合架构",
+    "subtitle": "不止做给搜索引擎看： 让大模型主动引用并推荐你的企业",
+    "category": "增长与流量工程",
+    "badge": "GEO 深度全景特刊",
+    "date": "2026.12.10",
+    "readMinutes": 13,
+    "chapterCount": 10,
+    "chapters": [
+      "交互式 AI 检索与引用 6 步全链路架构图（切换不同引擎观察权重变化）",
+      "不要凭感觉做 GEO：10,000 条真实查询测出的 9 大策略收益排行",
+      "Answer.AI、Stripe、Anthropic、Cloudflare 与 Vercel 的工程级打法",
+      "Profound / OtterlyAI / Peec AI / AthenaHQ 拆解，及国内豆包 / DeepSeek / Kimi / 元宝打法",
+      "腾讯官方 AnswerBit GEO 深度调研：大厂怎么做 AI 可见度闭环？",
+      "GitHub 高星开源 GEO / SEO 工具全景矩阵与「集大成整合架构」",
+      "AARCH 官网已同步落地的 6 项白帽 SEO + GEO 真实工程",
+      "企业官网 SEO + GEO 就绪度 100 分实时自测器",
+      "GEO & SEO 核心专有名词大白话百科"
+    ],
+    "features": [
+      "交互式架构图谱",
+      "实时筛选与检索",
+      "实战决策模拟器",
+      "专有名词百科"
+    ],
+    "tags": [
+      "GEO生成式引擎优化",
+      "SEO工程",
+      "腾讯AnswerBit",
+      "llms.txt",
+      "GitHub开源整合"
+    ],
+    "summary": "系统拆解 Princeton KDD 实证数据、Answer.AI/Stripe/Cloudflare 工程基建、腾讯官方 AnswerBit GEO 与海外 4 强商业平台、GitHub 顶级开源 GEO 工具链及 AARCH 官网真实落地监控体系。",
+    "file": "articles/geo-seo-master-guide.html",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/geo-seo-master-guide.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/geo-seo-master-guide.md"
+  },
+  {
+    "slug": "orca-openmausbot-grokbot-deep-dive",
+    "title": "Orca / OpenMausBot / Grok Bot 深度调研报告",
+    "subtitle": "Orca、OpenMausBot、Grok Bot 以及一整条「AI 同事」赛道",
+    "category": "智能体工程",
+    "badge": "深度横评特刊",
+    "date": "2026.12.10",
+    "readMinutes": 16,
+    "chapterCount": 11,
+    "chapters": [
+      "先给结论",
+      "认知校准：它们其实不是同一类东西",
+      "星数榜：真实快照，不含营销水分",
+      "Orca：给「一群编码智能体」修的跑道",
+      "OpenMausBot：把 Grok Bot 那层壳，开源了",
+      "Grok Bot：把云电脑当基础设施卖",
+      "横向对比总表",
+      "同类地图：还有 9 个值得知道的名字",
+      "六维评分（主观，可反驳）",
+      "怎么选：三条互斥的判断",
+      "坑与风险清单"
+    ],
+    "features": [
+      "12款产品横评",
+      "14维对比矩阵",
+      "六维评分卡",
+      "选型与风控清单"
+    ],
+    "tags": [
+      "Orca",
+      "OpenMausBot",
+      "Grok Bot",
+      "多Agent工作台",
+      "AI同事赛道",
+      "选型风控"
+    ],
+    "summary": "深度拆解 Orca（161k★ 编码并行 ADE）、OpenMausBot（31k★ 本地开源 AI 同事）与 Grok Bot（xAI 8C16G 云电脑订阅）及同赛道 9 款竞品：覆盖架构隔离、权限与凭据模型、真实星数与定价、14 维横向对比、六维评分与避坑选型指南。",
+    "file": "articles/orca-openmausbot-grokbot-deep-dive.html",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/orca-openmausbot-grokbot-deep-dive.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/orca-openmausbot-grokbot-deep-dive.md"
+  },
+  {
+    "slug": "ai-panorama-guide",
+    "title": "2026 AI 全栈生态与产品架构全景指南 · 产品经理深度实战版",
+    "subtitle": "别再被 AI 新词绕晕： 一张会动的全栈生态地图",
+    "category": "全栈架构深研",
+    "badge": "交互式全景特刊",
+    "date": "2026.12.09",
+    "readMinutes": 43,
+    "chapterCount": 9,
+    "chapters": [
+      "AI 全栈 6 层架构交互地图（点击任意节点点亮调用链）",
+      "底层有哪些模型可以调用？（2026 末全景版）",
+      "什么是 Harness 工程？为什么它比换模型更关键？",
+      "AI 应用层六大产品类型深度调研",
+      "多 Bot / 多 Agent 工具与产品间的组织关系图谱",
+      "讲透 Layer 5 四大总控神器：OpenMausBot、T3 Code、Superset (Paradev)、Paperclip AI（含第 6 类工作流边界）",
+      "把想法变成现实：按你的当下场景一键配齐技术栈",
+      "AI 专有名词大白话百科词典"
+    ],
+    "features": [
+      "交互式架构图谱",
+      "实时筛选与检索",
+      "实战决策模拟器",
+      "专有名词百科"
+    ],
+    "tags": [
+      "AI全栈6层架构",
+      "Harness工程",
+      "多Agent总控",
+      "MCP/ACP协议",
+      "38词百科"
+    ],
+    "summary": "以产品经理与系统架构视角打通 2026 AI 全栈 6 层生态：涵盖 20+ 主流模型智能路由模拟、Harness 自检闭环动画、四大顶级多 Agent 总控面（OpenMausBot / T3 Code / Paradev / Paperclip）1v1 深评与 38 词实时检索百科。",
+    "file": "articles/ai-panorama-guide.html",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/ai-panorama-guide.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/ai-panorama-guide.md"
+  }
+]
