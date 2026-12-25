@@ -1,5 +1,46 @@
 [
   {
+    "slug": "multi-host-agent-memory-architecture",
+    "title": "多机协同 AI Agent 共享记忆系统：大白话架构原理与工程实战指南",
+    "subtitle": "多机协同 AI Agent 共享记忆系统： 大白话讲透工作原理与日常实战操作",
+    "category": "智能体工程",
+    "badge": "工程实战 · 大白话详解",
+    "date": "2026.12.25",
+    "readMinutes": 16,
+    "chapterCount": 10,
+    "chapters": [
+      "先用一句话看懂：为什么多机环境必须建统一记忆中枢？",
+      "7 节点交互拓扑图谱（点击任意节点透视职责）",
+      "核心原理：四层冷热记忆金字塔（又快、又准、又省 Token）",
+      "一条记忆的全链路漂流：从一句话到全网 7 款 AI 都学会",
+      "7 大 AI 客户端适配矩阵（按节点角色筛选）",
+      "移动端小程序 ↔ 桌面控制台的 30 秒双向脱敏桥接",
+      "四重容灾保险箱与单向 DMZ 防火墙",
+      "实际怎么用？8 大日常高频操作模拟器",
+      "5 条不可触碰的安全与运维红线",
+      "大白话术语百科词典（支持实时检索）"
+    ],
+    "features": [
+      "7节点交互拓扑",
+      "四层冷热记忆",
+      "7大AI适配矩阵",
+      "8大情景模拟器"
+    ],
+    "tags": [
+      "多机协同",
+      "Agent记忆系统",
+      "Tailscale",
+      "MCP协议",
+      "16KB预算阀",
+      "容灾架构"
+    ],
+    "summary": "用通俗大白话讲透多机协同 AI Agent 共享记忆系统的工作原理与日常实战操作：涵盖 Tailscale 7 节点参考拓扑、四层冷热记忆金字塔、16 KB 热记忆预算阀、7 大 AI 客户端锚点块原子同步、移动端 30 秒双向脱敏桥接、四重容灾备份与 8 大高频操作模拟器。",
+    "file": "articles/multi-host-agent-memory-architecture.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/multi-host-agent-memory-architecture.md",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/multi-host-agent-memory-architecture.html"
+  },
+  {
     "slug": "agent-follow-mcp-living-web-manifesto",
     "title": "人点关注，AI 连 MCP：当网站成为活体节点，智能体时代的组织社交协议与心智资产范式",
     "subtitle": "人和人社交点关注，未来 Agent 和 Agent 社交点 MCP：双轨关注协议、K-S-M-H 四元心智资产模型与活体官网工程落地",

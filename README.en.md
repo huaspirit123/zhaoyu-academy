@@ -28,7 +28,7 @@
 
 ## Archive Coverage
 
-Currently indexing **15 deep research publications** spanning Physical AI & Embodied Systems (JEPA, RUA, Spatial Super-Agents), Post-Software Civilization Architecture, Multi-Agent Orchestration, Zero-Token Personal AI OS, Frontier Open-Weight Models, and Enterprise GEO/ACO Engineering. See the full catalog in [`README.md`](./README.md) or [`catalog.json`](./catalog.json).
+Currently indexing **16 deep research publications** spanning Physical AI & Embodied Systems (JEPA, RUA, Spatial Super-Agents), Post-Software Civilization Architecture, Multi-Agent Orchestration, Zero-Token Personal AI OS, Frontier Open-Weight Models, and Enterprise GEO/ACO Engineering. See the full catalog in [`README.md`](./README.md) or [`catalog.json`](./catalog.json).
 
 ## Licensing & Citation
 

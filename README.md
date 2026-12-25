@@ -7,7 +7,7 @@
 
 [![兆域学堂交互总馆](https://img.shields.io/badge/交互式总馆-兆域学堂_arch--ai.top-1B4DFF?style=for-the-badge)](https://arch-ai.top/academy/)
 [![AARCH 兆域智能官网](https://img.shields.io/badge/Initiated_by-AARCH_兆域智能-0D1321?style=for-the-badge)](https://arch-ai.top/)
-[![已收录研究](https://img.shields.io/badge/Published_Studies-15_篇_(147_模块)-059669?style=for-the-badge)](./articles/index.md)
+[![已收录研究](https://img.shields.io/badge/Published_Studies-16_篇_(157_模块)-059669?style=for-the-badge)](./articles/index.md)
 [![Docs License: CC BY-SA 4.0](https://img.shields.io/badge/Papers-CC_BY--SA_4.0-4F46E5?style=for-the-badge)](./LICENSE-DOCS-CC-BY-SA-4.0.txt)
 [![Code License: Apache 2.0](https://img.shields.io/badge/Schemas_&_Code-Apache_2.0-0284C7?style=for-the-badge)](./LICENSE)
 
@@ -37,27 +37,28 @@
 
 ---
 
-## 兆域学堂全量研究目录（共 15 篇 · 双向联动索引）
+## 兆域学堂全量研究目录（共 16 篇 · 双向联动索引）
 
-> 最近全量同步日期：`2026-12-24`（由 `arch-ai-site/scripts/sync_to_github_academy.py` 自动维护，未来每次上传至兆域学堂的新研报均自动同步入库）
+> 最近全量同步日期：`2026-12-25`（由 `arch-ai-site/scripts/sync_to_github_academy.py` 自动维护，未来每次上传至兆域学堂的新研报均自动同步入库）
 
 | # | 日期 | 栏目分类 | 研究标题 | GitHub 归档 | 兆域学堂交互版 |
 |---:|---|---|---|---|---|
-| 01 | 2026.12.24 | 智能体工程 | **人点关注，AI 连 MCP：当网站成为活体节点，智能体时代的组织社交协议与心智资产范式** | [完整论文](./papers/agent-follow-mcp-living-web-manifesto/PAPER.zh-CN.md) · [导读](./articles/agent-follow-mcp-living-web-manifesto.md) | [交互版 ↗](https://arch-ai.top/academy/articles/agent-follow-mcp-living-web-manifesto.html) |
-| 02 | 2026.12.24 | 具身智能与工业实战 | **万物即机体：超越人形幻觉，广义硬件智能体与大型空间的超级具身范式** | [完整论文](./papers/ambient-hardware-agent-manifesto/PAPER.zh-CN.md) · [导读](./articles/ambient-hardware-agent-manifesto.md) | [交互版 ↗](https://arch-ai.top/academy/articles/ambient-hardware-agent-manifesto.html) |
-| 03 | 2026.12.24 | 前沿模型研究 | **中国开源模型怎样才能超越海外闭源模型？** | [归档要点](./articles/china-open-models-frontier.md) | [交互版 ↗](https://arch-ai.top/academy/articles/china-open-models-frontier.html) |
-| 04 | 2026.12.23 | 增长与流量工程 | **TinyFish × ACO 终极深度剖析：从“无官网百万用户”神话看智能体目录分发、底层浏览器基建与商业化新机会** | [归档要点](./articles/tinyfish-aco-deep-dive.md) | [交互版 ↗](https://arch-ai.top/academy/articles/tinyfish-aco-deep-dive.html) |
-| 05 | 2026.12.23 | 社会与技术 | **软件已死，文明升维：后软件时代的 AI 三层架构、面状突破与人类专注力经济** | [归档要点](./articles/post-software-civilization-manifesto.md) | [交互版 ↗](https://arch-ai.top/academy/articles/post-software-civilization-manifesto.html) |
-| 06 | 2026.12.22 | 社会与技术 | **当智能不再稀缺：AI 社会冲击与新运行框架** | [归档要点](./articles/ai-society-2036.md) | [交互版 ↗](https://arch-ai.top/academy/articles/ai-society-2036.html) |
-| 07 | 2026.12.22 | 全栈架构深研 | **个人私有 AI 工作 OS 全栈架构实战：0-Token 机械守护 × 按需大模型分层的极简多端工程范式** | [归档要点](./articles/personal-ai-os-zero-token-architecture.md) | [交互版 ↗](https://arch-ai.top/academy/articles/personal-ai-os-zero-token-architecture.html) |
-| 08 | 2026.12.18 | 具身智能与工业实战 | **JEPA 世界模型终极深度解读：从 LeJEPA、V-JEPA 2.1、H-JEPA 到轨道机器人与全谱系物理传感器的范式革命** | [归档要点](./articles/jepa-world-model-sensors-rail-robot-guide.md) | [交互版 ↗](https://arch-ai.top/academy/articles/jepa-world-model-sensors-rail-robot-guide.html) |
-| 09 | 2026.12.17 | 具身智能与工业实战 | **机器人控制新范式 RUA（Robot-Use Agent）全解与轨道式智能巡检机器人实战落地指南** | [归档要点](./articles/rua-rail-inspection-robot-guide.md) | [交互版 ↗](https://arch-ai.top/academy/articles/rua-rail-inspection-robot-guide.html) |
-| 10 | 2026.12.15 | 增长与流量工程 | **Firecrawl × FireGEO 深度调研报告 · 22 万星 AI 抓取基建与开源 GEO/SEO 增长方法论全解** | [归档要点](./articles/firecrawl-firegeo-deep-dive.md) | [交互版 ↗](https://arch-ai.top/academy/articles/firecrawl-firegeo-deep-dive.html) |
-| 11 | 2026.12.14 | 智能体工程 | **个人多电脑主机组网与多 Agent 协同部署细则手册 · 生产级私域算力网格** | [归档要点](./articles/personal-multi-host-agent-mesh-guide.md) | [交互版 ↗](https://arch-ai.top/academy/articles/personal-multi-host-agent-mesh-guide.html) |
-| 12 | 2026.12.12 | 智能体工程 | **Orca 全景实战指南 · 上手教程、多 Agent 编排、竞品横评与优缺点深析** | [归档要点](./articles/orca-complete-guide.md) | [交互版 ↗](https://arch-ai.top/academy/articles/orca-complete-guide.html) |
-| 13 | 2026.12.10 | 增长与流量工程 | **2026 GEO 与 SEO 全景实战指南 · 全球顶级实践与 GitHub 开源整合架构** | [归档要点](./articles/geo-seo-master-guide.md) | [交互版 ↗](https://arch-ai.top/academy/articles/geo-seo-master-guide.html) |
-| 14 | 2026.12.10 | 智能体工程 | **Orca / OpenMausBot / Grok Bot 深度调研报告** | [归档要点](./articles/orca-openmausbot-grokbot-deep-dive.md) | [交互版 ↗](https://arch-ai.top/academy/articles/orca-openmausbot-grokbot-deep-dive.html) |
-| 15 | 2026.12.09 | 全栈架构深研 | **2026 AI 全栈生态与产品架构全景指南 · 产品经理深度实战版** | [归档要点](./articles/ai-panorama-guide.md) | [交互版 ↗](https://arch-ai.top/academy/articles/ai-panorama-guide.html) |
+| 01 | 2026.12.25 | 智能体工程 | **多机协同 AI Agent 共享记忆系统：大白话架构原理与工程实战指南** | [归档要点](./articles/multi-host-agent-memory-architecture.md) | [交互版 ↗](https://arch-ai.top/academy/articles/multi-host-agent-memory-architecture.html) |
+| 02 | 2026.12.24 | 智能体工程 | **人点关注，AI 连 MCP：当网站成为活体节点，智能体时代的组织社交协议与心智资产范式** | [完整论文](./papers/agent-follow-mcp-living-web-manifesto/PAPER.zh-CN.md) · [导读](./articles/agent-follow-mcp-living-web-manifesto.md) | [交互版 ↗](https://arch-ai.top/academy/articles/agent-follow-mcp-living-web-manifesto.html) |
+| 03 | 2026.12.24 | 具身智能与工业实战 | **万物即机体：超越人形幻觉，广义硬件智能体与大型空间的超级具身范式** | [完整论文](./papers/ambient-hardware-agent-manifesto/PAPER.zh-CN.md) · [导读](./articles/ambient-hardware-agent-manifesto.md) | [交互版 ↗](https://arch-ai.top/academy/articles/ambient-hardware-agent-manifesto.html) |
+| 04 | 2026.12.24 | 前沿模型研究 | **中国开源模型怎样才能超越海外闭源模型？** | [归档要点](./articles/china-open-models-frontier.md) | [交互版 ↗](https://arch-ai.top/academy/articles/china-open-models-frontier.html) |
+| 05 | 2026.12.23 | 增长与流量工程 | **TinyFish × ACO 终极深度剖析：从“无官网百万用户”神话看智能体目录分发、底层浏览器基建与商业化新机会** | [归档要点](./articles/tinyfish-aco-deep-dive.md) | [交互版 ↗](https://arch-ai.top/academy/articles/tinyfish-aco-deep-dive.html) |
+| 06 | 2026.12.23 | 社会与技术 | **软件已死，文明升维：后软件时代的 AI 三层架构、面状突破与人类专注力经济** | [归档要点](./articles/post-software-civilization-manifesto.md) | [交互版 ↗](https://arch-ai.top/academy/articles/post-software-civilization-manifesto.html) |
+| 07 | 2026.12.22 | 社会与技术 | **当智能不再稀缺：AI 社会冲击与新运行框架** | [归档要点](./articles/ai-society-2036.md) | [交互版 ↗](https://arch-ai.top/academy/articles/ai-society-2036.html) |
+| 08 | 2026.12.22 | 全栈架构深研 | **个人私有 AI 工作 OS 全栈架构实战：0-Token 机械守护 × 按需大模型分层的极简多端工程范式** | [归档要点](./articles/personal-ai-os-zero-token-architecture.md) | [交互版 ↗](https://arch-ai.top/academy/articles/personal-ai-os-zero-token-architecture.html) |
+| 09 | 2026.12.18 | 具身智能与工业实战 | **JEPA 世界模型终极深度解读：从 LeJEPA、V-JEPA 2.1、H-JEPA 到轨道机器人与全谱系物理传感器的范式革命** | [归档要点](./articles/jepa-world-model-sensors-rail-robot-guide.md) | [交互版 ↗](https://arch-ai.top/academy/articles/jepa-world-model-sensors-rail-robot-guide.html) |
+| 10 | 2026.12.17 | 具身智能与工业实战 | **机器人控制新范式 RUA（Robot-Use Agent）全解与轨道式智能巡检机器人实战落地指南** | [归档要点](./articles/rua-rail-inspection-robot-guide.md) | [交互版 ↗](https://arch-ai.top/academy/articles/rua-rail-inspection-robot-guide.html) |
+| 11 | 2026.12.15 | 增长与流量工程 | **Firecrawl × FireGEO 深度调研报告 · 22 万星 AI 抓取基建与开源 GEO/SEO 增长方法论全解** | [归档要点](./articles/firecrawl-firegeo-deep-dive.md) | [交互版 ↗](https://arch-ai.top/academy/articles/firecrawl-firegeo-deep-dive.html) |
+| 12 | 2026.12.14 | 智能体工程 | **个人多电脑主机组网与多 Agent 协同部署细则手册 · 生产级私域算力网格** | [归档要点](./articles/personal-multi-host-agent-mesh-guide.md) | [交互版 ↗](https://arch-ai.top/academy/articles/personal-multi-host-agent-mesh-guide.html) |
+| 13 | 2026.12.12 | 智能体工程 | **Orca 全景实战指南 · 上手教程、多 Agent 编排、竞品横评与优缺点深析** | [归档要点](./articles/orca-complete-guide.md) | [交互版 ↗](https://arch-ai.top/academy/articles/orca-complete-guide.html) |
+| 14 | 2026.12.10 | 增长与流量工程 | **2026 GEO 与 SEO 全景实战指南 · 全球顶级实践与 GitHub 开源整合架构** | [归档要点](./articles/geo-seo-master-guide.md) | [交互版 ↗](https://arch-ai.top/academy/articles/geo-seo-master-guide.html) |
+| 15 | 2026.12.10 | 智能体工程 | **Orca / OpenMausBot / Grok Bot 深度调研报告** | [归档要点](./articles/orca-openmausbot-grokbot-deep-dive.md) | [交互版 ↗](https://arch-ai.top/academy/articles/orca-openmausbot-grokbot-deep-dive.html) |
+| 16 | 2026.12.09 | 全栈架构深研 | **2026 AI 全栈生态与产品架构全景指南 · 产品经理深度实战版** | [归档要点](./articles/ai-panorama-guide.md) | [交互版 ↗](https://arch-ai.top/academy/articles/ai-panorama-guide.html) |
 
 ---
 
