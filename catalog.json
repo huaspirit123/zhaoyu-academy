@@ -1,5 +1,41 @@
 [
   {
+    "slug": "ai-capital-allocation",
+    "title": "大模型公司的终局，是投资公司吗？",
+    "subtitle": "从实验室里的一次追问，到企业的第一张采购单",
+    "category": "社会与技术",
+    "badge": "产业观察 · 观点",
+    "date": "2026.12.27",
+    "readMinutes": 7,
+    "chapterCount": 5,
+    "chapters": [
+      "科学家换了问法，意味着什么？",
+      "问得最多的地方，钱未必最多",
+      "先给一次实验付钱",
+      "一家公司能看多远，又能留下多少钱？",
+      "五年以后，拿什么证明我错了？"
+    ],
+    "features": [
+      "公开数据图解",
+      "市场份额算例",
+      "三到五年预测",
+      "可下载 PDF"
+    ],
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "Google",
+      "科研转化",
+      "产业投资",
+      "资本配置"
+    ],
+    "summary": "Anthropic 能近实时观察使用变化，外界约在月末 45 天后才拿到月度数据。沿着一张对不平的单据，看看模型公司能否比投资人更早发现需求，又能否把这个时间差变成投资回报。",
+    "file": "articles/ai-capital-allocation.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/ai-capital-allocation.md",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/ai-capital-allocation.html"
+  },
+  {
     "slug": "multi-host-agent-memory-architecture",
     "title": "多机协同 AI Agent 共享记忆系统：大白话架构原理与工程实战指南",
     "subtitle": "多机协同 AI Agent 共享记忆系统： 大白话讲透工作原理与日常实战操作",
