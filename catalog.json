@@ -1,5 +1,39 @@
 [
   {
+    "slug": "be-water-my-friend",
+    "title": "Be Water, My Friend",
+    "subtitle": "未来五年，个人智能体会是什么样子？",
+    "category": "社会与技术",
+    "badge": "未来五年 · 观点",
+    "date": "2026.12.28",
+    "readMinutes": 5,
+    "chapterCount": 4,
+    "chapters": [
+      "一间机房，最后落在谁的桌上？",
+      "把 Blender 拆开来用",
+      "有时是一张世界地图，有时只有八个字",
+      "护城河把谁围在了里面？"
+    ],
+    "features": [
+      "观点随笔",
+      "五年预测",
+      "建筑设计场景",
+      "可下载 PDF"
+    ],
+    "tags": [
+      "个人智能体",
+      "个人算力",
+      "操作系统",
+      "Blender",
+      "人机交互"
+    ],
+    "summary": "我问天气，它给我一段雨停的空隙。我问公司的钱够不够用，它给我一张能改的表。等我问完，桌面又空了。未来五年，个人智能体会像水一样，随问题成形。",
+    "file": "articles/be-water-my-friend.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/be-water-my-friend.md",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/be-water-my-friend.html"
+  },
+  {
     "slug": "ai-capital-allocation",
     "title": "大模型公司的终局，是投资公司吗？",
     "subtitle": "从实验室里的一次追问，到企业的第一张采购单",
