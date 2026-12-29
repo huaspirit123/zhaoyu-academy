@@ -1,6 +1,10 @@
 # 兆域学堂全量文章归档索引
 
-本目录自动镜像 [兆域学堂官网总馆](https://arch-ai.top/academy/) 全部已公开的 **18** 篇深度调研特刊与学术白皮书。
+本目录自动镜像 [兆域学堂官网总馆](https://arch-ai.top/academy/) 全部已公开的 **19** 篇深度调研特刊与学术白皮书。
+
+## 深度调研
+
+- **2026.12.30** · [Palantir 的生意，中国能复制吗？](./palantir-business-china.md) · [兆域学堂交互版 ↗](https://arch-ai.top/academy/articles/palantir-business-china.html) — 提前拆下 14 个部件，谁拿到了五年合同？从空客、英国医院到虹桥机场，看 Palantir 如何赚钱、它选择服务谁，以及中国企业能学到什么。…
 
 ## 社会与技术
 

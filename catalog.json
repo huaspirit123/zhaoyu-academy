@@ -1,5 +1,45 @@
 [
   {
+    "slug": "palantir-business-china",
+    "title": "Palantir 的生意，中国能复制吗？",
+    "subtitle": "从一架飞机的维修窗口，到一间手术室的空档",
+    "category": "深度调研",
+    "badge": "公司研究 · 企业软件",
+    "date": "2026.12.30",
+    "readMinutes": 11,
+    "chapterCount": 10,
+    "chapters": [
+      "01 一张五年合约，三家公司的位置",
+      "02 软件要认识那一件已经被预订的备件",
+      "03 工程师进了现场，怎么还赚得到软件的钱？",
+      "04 同一笔扩单，卖方和买方各有一本账",
+      "05 为什么一间医院愿意用，另一间却未必？",
+      "06 Palantir 的价值观，在哪里付出了代价？",
+      "07 在中国，最强的竞争者可能就是客户",
+      "08 第二座站，才看得出生意能不能成立",
+      "09 把续约的理由留给客户",
+      "10 资料与口径"
+    ],
+    "features": [
+      "企业财报",
+      "中外案例",
+      "采购测算",
+      "PDF 阅读版"
+    ],
+    "tags": [
+      "Palantir",
+      "企业软件",
+      "商业模式",
+      "智能运维",
+      "数据治理"
+    ],
+    "summary": "提前拆下 14 个部件，谁拿到了五年合同？从空客、英国医院到虹桥机场，看 Palantir 如何赚钱、它选择服务谁，以及中国企业能学到什么。",
+    "file": "articles/palantir-business-china.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/palantir-business-china.md",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/palantir-business-china.html"
+  },
+  {
     "slug": "be-water-my-friend",
     "title": "Be Water, My Friend",
     "subtitle": "未来五年，个人智能体会是什么样子？",
