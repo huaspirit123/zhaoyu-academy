@@ -1,5 +1,45 @@
 [
   {
+    "slug": "enterprise-ai-viability-brain",
+    "title": "企业不需要 100 个 AI 副驾驶，只需要一个懂生死账的总参谋长",
+    "subtitle": "为什么员工用 AI 越快，公司反而越慢？——从「失控 Swarm 熵爆」到围绕企业存活能力的统一主脑",
+    "category": "企业架构",
+    "badge": "深度批判 · 企业架构",
+    "date": "2026.12.31",
+    "readMinutes": 14,
+    "chapterCount": 10,
+    "chapters": [
+      "01 伪落地批判：WorkBuddy、个人工作流与 Skill 正在把公司拖入「核验破产」",
+      "02 这不是体感偏差，全球企业账本已经亮起红灯",
+      "03 第一性原理回归：企业 AI 的起点不是「工具」，而是「存活能力」",
+      "04 形象地看：别养 100 个外包文秘，去造一个永不离职的「企业总参谋长」",
+      "05 系统全景：从「存活能力」生长出来的六大神经回路",
+      "06 把「多产」改回「压缩」：信息流在组织里该怎么走？",
+      "07 红队反证：这套架构最容易被攻破的两个软肋",
+      "08 防烂尾实施路线：三个月落地，外加四把明天就能用的「审计尺」",
+      "09 资料、口径与方法论说明"
+    ],
+    "features": [
+      "反熵爆架构",
+      "全球实证数据",
+      "六大神经回路",
+      "PDF 阅读版"
+    ],
+    "tags": [
+      "企业级AI",
+      "统一主脑",
+      "反Workslop",
+      "Swarm失控",
+      "可行系统模型",
+      "企业治理"
+    ],
+    "summary": "抨击离散化 WorkBuddy、个人工作流与 Skill 模板把企业拖入「核验破产」与失控 Swarm 熵爆的伪落地陷阱；回归企业「存活能力」第一性原理，提出由单一「企业总参谋长」生长出六大协同神经回路的完整架构与四把防熵爆审计尺。",
+    "file": "articles/enterprise-ai-viability-brain.html",
+    "githubUrl": "https://github.com/huaspirit123/zhaoyu-academy/blob/main/articles/enterprise-ai-viability-brain.md",
+    "featured": true,
+    "webUrl": "https://arch-ai.top/academy/articles/enterprise-ai-viability-brain.html"
+  },
+  {
     "slug": "palantir-business-china",
     "title": "Palantir 的生意，中国能复制吗？",
     "subtitle": "从一架飞机的维修窗口，到一间手术室的空档",

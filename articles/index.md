@@ -1,6 +1,10 @@
 # 兆域学堂全量文章归档索引
 
-本目录自动镜像 [兆域学堂官网总馆](https://arch-ai.top/academy/) 全部已公开的 **19** 篇深度调研特刊与学术白皮书。
+本目录自动镜像 [兆域学堂官网总馆](https://arch-ai.top/academy/) 全部已公开的 **20** 篇深度调研特刊与学术白皮书。
+
+## 企业架构
+
+- **2026.12.31** · [企业不需要 100 个 AI 副驾驶，只需要一个懂生死账的总参谋长](./enterprise-ai-viability-brain.md) · [兆域学堂交互版 ↗](https://arch-ai.top/academy/articles/enterprise-ai-viability-brain.html) — 抨击离散化 WorkBuddy、个人工作流与 Skill 模板把企业拖入「核验破产」与失控 Swarm 熵爆的伪落地陷阱；回归企业「存活能力」第一性原理，提出由单一「企业总参谋长」生长出六大协同神经回路的完整架构与四把防熵爆审计尺。…
 
 ## 深度调研
 
